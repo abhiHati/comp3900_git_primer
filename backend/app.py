@@ -95,7 +95,7 @@ def get_stats():
 
     marks = [s["mark"] for s in students]
     count = len(marks)
-    average = sum(marks) / count
+    average = "%.2f" % (sum(marks) / count if count > 0 else 0)
     min_mark = min(marks)
     max_mark = max(marks)
 
